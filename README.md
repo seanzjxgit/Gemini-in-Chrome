@@ -2,7 +2,7 @@
 
 ## Method for macos
 
-1. Set your chrome language as English, or you can execute the following command:
+1. Set your chrome language as English(Chinese-Simplified might also be Ok), or you can execute the following command:
     ```Bash
    defaults write com.google.Chrome AppleLanguages '("en-US")'
     ```
@@ -18,6 +18,8 @@
 
 After these steps, you can see Gemini-in-Chrome is open.
 
+5. For better usage, you can download the MacOS application in the main branch. The app named "Chrome-Us.app" is used on the new macbook powershelled by Apple Silicon, which means it may `not work well` on the Intel macbook.
+
 For more convenient use, you can clone this program in /Applications and execute this command: 
     ```
     xattr -dr com.apple.quarantine ~/Chrome-US.app
@@ -25,7 +27,7 @@ For more convenient use, you can clone this program in /Applications and execute
 
 ## Method for Windows
 
-1. Set your chrome language as English.
+1. Set your chrome language as English(Chinese-Simplified might also be Ok).
 
 2. Check proxy address.
 
@@ -33,6 +35,14 @@ For more convenient use, you can clone this program in /Applications and execute
 
 4. Run this command:
     ```Bash
-   irm https://raw.githubusercontent.com/appsail/Gemini-in-Chrome/main/install.ps1 | iex
+   irm https://raw.githubusercontent.com/seanzjx/Gemini-in-Chrome/main/install.ps1 | iex
     ```
+    or dowmload the file named "install.ps1" and run in powershell
+
+5. If there is still some unknown problem, you can try in the following command:
+   ```
+   Start-Process -FilePath "C:\Program Files\Google\Chrome\Application\chrome.exe" -ArgumentList "--variations-override-country=us"
+   ```
+
+   If this command works, please add the parameter " --variations-override-country=us" in the shortcut of Google Chrome
 
