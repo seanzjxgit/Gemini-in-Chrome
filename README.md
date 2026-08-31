@@ -35,7 +35,7 @@ For more convenient use, you can clone this program in /Applications and execute
 
 4. Run this command:
     ```Bash
-   irm https://raw.githubusercontent.com/seanzjx/Gemini-in-Chrome/main/install.ps1 | iex
+   irm https://raw.githubusercontent.com/seanzjxgit/Gemini-in-Chrome/main/install.ps1 | iex
     ```
     or dowmload the file named "install.ps1" and run in powershell
 
