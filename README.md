@@ -20,10 +20,7 @@ After these steps, you can see Gemini-in-Chrome is open.
 
 5. For better usage, you can download the MacOS application in the main branch. The app named "Chrome-Us.app" is used on the new macbook powershelled by Apple Silicon, which means it may `not work well` on the Intel macbook.
 
-For more convenient use, you can clone this program in /Applications and execute this command: 
-    ```
-    xattr -dr com.apple.quarantine ~/Chrome-US.app
-    ```
+
 
 ## Method for Windows
 
